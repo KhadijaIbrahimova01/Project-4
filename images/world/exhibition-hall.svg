@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" fill="none">
+  <defs>
+    <linearGradient id="museum-stone" x1="63" y1="101" x2="293" y2="260" gradientUnits="userSpaceOnUse"><stop stop-color="#F5EBDD"/><stop offset="1" stop-color="#D3C0A2"/></linearGradient>
+    <linearGradient id="museum-roof" x1="59" y1="92" x2="299" y2="140" gradientUnits="userSpaceOnUse"><stop stop-color="#977C8F"/><stop offset="1" stop-color="#72586A"/></linearGradient>
+    <linearGradient id="museum-glass" x1="130" y1="163" x2="253" y2="221" gradientUnits="userSpaceOnUse"><stop stop-color="#D7C8A7"/><stop offset="1" stop-color="#A68C69"/></linearGradient>
+    <filter id="shadow" x="29" y="60" width="308" height="269" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <path d="M34 277c46-28 100-31 150-16 58-19 113-7 153 17-41 32-103 41-160 28-51 14-107 2-140-17-11-6-13-9-3-12Z" fill="#455947" fill-opacity=".25" filter="url(#shadow)"/>
+  <path d="M35 266c47-27 100-27 151-12 56-19 114-7 154 19-46 31-105 38-163 25-51 15-109 4-140-15-11-7-12-12-2-17Z" fill="#C5C9AE"/>
+  <path d="M91 141h183v94H91z" fill="url(#museum-stone)"/>
+  <path d="m68 132 115-61 116 61-12 12H80z" fill="url(#museum-roof)"/>
+  <path d="m82 131 101-52 101 52" stroke="#C6A7B4" stroke-width="3"/>
+  <path d="M81 135h205v11H81z" fill="#B49B7C"/>
+  <path d="M101 150h18v84h-18zm38 0h18v84h-18zm38 0h18v84h-18zm38 0h18v84h-18zm38 0h18v84h-18z" fill="#EFE3D0"/>
+  <path d="M98 149h24v8H98zm38 0h24v8h-24zm38 0h24v8h-24zm38 0h24v8h-24zm38 0h24v8h-24z" fill="#B59D81"/>
+  <path d="M107 160v69m38-69v69m38-69v69m38-69v69m38-69v69" stroke="#D4C0A4" stroke-width="2"/>
+  <path d="M91 232h183v11H91z" fill="#A88E70"/>
+  <path d="M160 179h45v55h-45z" fill="url(#museum-glass)"/>
+  <path d="M166 185h33v47h-33z" fill="#E8D9B7" fill-opacity=".76"/>
+  <path d="M173 195h19v26h-19z" fill="#8B6B62"/>
+  <path d="m170 194 12-10 13 10" fill="#C99C70"/>
+  <path d="M156 173h52v8h-52z" fill="#8C725B"/>
+  <path d="M159 234h47v9h-47z" fill="#8D7059"/>
+  <path d="M73 253h219m-204 9h187" stroke="#AB9278" stroke-width="4" stroke-linecap="round"/>
+  <path d="m111 251 69 20 69-20" stroke="#E9D7BE" stroke-width="5" stroke-linecap="round"/>
+  <path d="M76 250c0-18 8-27 17-26s14 11 12 26m163 0c0-18 8-27 17-26s14 11 12 26" stroke="#748962" stroke-width="5" stroke-linecap="round"/>
+  <path d="M72 248c12-12 23-12 35-5m156 5c12-11 23-12 35-5" stroke="#A9B581" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#D6988E"><circle cx="82" cy="235" r="4"/><circle cx="98" cy="240" r="3"/><circle cx="270" cy="235" r="4"/><circle cx="284" cy="241" r="3"/></g>
+  <path d="M76 124h16m-8-20v20m-6-16 6-4 6 4m180 16h16m-8-20v20m-6-16 6-4 6 4" stroke="#89726B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M132 108h102m-88-8h74" stroke="#E7D6BF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M57 260h22m-18 7h18m-15 0-3 12m17-12 3 12" stroke="#835F4A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M55 257h27" stroke="#C1966E" stroke-width="6" stroke-linecap="round"/>
+</svg>
