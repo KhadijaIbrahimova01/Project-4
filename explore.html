@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the illustrated town in Khadija's World.">
+    <title>Explore | Khadija's World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="explore-page">
+    <header>
+        <a class="brand" href="index.html">Khadija's World<span>.</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a class="active" href="explore.html">Explore</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="town-page">
+        <h1 class="sr-only">Explore Khadija's World</h1>
+        <section class="town-stage" aria-label="Illustrated town map. Select a building to visit its page.">
+            <div class="town-world">
+            <picture class="town-landscape" aria-hidden="true">
+                <source media="(max-width: 700px)" srcset="images/world/town-landscape-mobile.svg">
+                <img src="images/world/town-landscape.svg" alt="">
+            </picture>
+            <div class="town-buildings">
+                <a class="town-building building-home" href="about.html" data-destination="Home" aria-label="Visit Home: biography and personal interests">
+                    <img class="building-illustration" src="images/world/home.svg" alt="">
+                    <span class="building-name">HOME</span>
+                </a>
+                <a class="town-building building-university" href="university.html" data-destination="University" aria-label="Visit University: ADA University and my studies">
+                    <img class="building-illustration" src="images/world/university.svg" alt="">
+                    <span class="building-name">UNIVERSITY</span>
+                </a>
+                <a class="town-building building-volunteering" href="volunteering.html" data-destination="Volunteering" aria-label="Visit Volunteering: COP29, WUF13, and community work">
+                    <img class="building-illustration" src="images/world/community-center.svg" alt="">
+                    <span class="building-name">VOLUNTEERING</span>
+                </a>
+                <a class="town-building building-achievements" href="achievements.html" data-destination="Achievements" aria-label="Visit Achievements: awards, tests, and certificates">
+                    <img class="building-illustration" src="images/world/exhibition-hall.svg" alt="">
+                    <span class="building-name">ACHIEVEMENTS</span>
+                </a>
+                <a class="town-building building-projects" href="projects.html" data-destination="Projects" aria-label="Visit Projects: Project 1, Hour of Code, and Robotics">
+                    <img class="building-illustration" src="images/world/technology-lab.svg" alt="">
+                    <span class="building-name">PROJECTS</span>
+                </a>
+            </div>
+            <div class="town-character" id="town-avatar" data-state="idle" aria-hidden="true">
+                <img class="character-art" src="images/world/khadija-standing.png" alt="">
+                <span class="character-shadow"></span>
+            </div>
+            </div>
+            <p class="sr-only" id="town-status" aria-live="polite" aria-atomic="true"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
