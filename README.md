@@ -40,6 +40,10 @@ To add an image to a gallery, replace one `.gallery-placeholder` in the matching
     <img src="images/university/campus.jpg" alt="Describe what is actually shown">
 </button>
 ```
+## Live Website
+
+Visit my portfolio:
+https://khadijaibrahimova01.github.io/Project-4/
 
 Change the path and write specific, accurate alt text and a caption for each image. The image viewer opens when the button is selected, closes with Escape or its close button, and displays the photo at a larger size.
 
